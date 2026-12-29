@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -LittleLearners_Squirrel_Updatezip. -d extracted
+          zip -LittleLearners_Squirrel_Updatezip. -d extracted
           PROJECT_DIR=$(find extracted -name settings.gradle -printf '%h\n' | head -n 1)
           if [ -z "$PROJECT_DIR" ]; then
             echo "Android project not found"
